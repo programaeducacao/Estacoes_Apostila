@@ -29,7 +29,7 @@ Configuração:
 
 Abra o arquivo desejado.
 
-Configure as credenciais de Wi-Fi e Broker MQTT (se aplicável).
+Configure as credenciais de Wi-Fi e NTP (se aplicável).
 
 Selecione a placa correspondente no menu Ferramentas > Placa.
 
