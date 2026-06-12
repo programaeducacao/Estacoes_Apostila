@@ -2,7 +2,9 @@
 
 🌦️ Projeto Estação Meteorológica Programa Educação Repositório de Scripts e Implementações de Hardware Este repositório centraliza o ecossistema de código desenvolvido para a Apostila de Estação Meteorológica de Baixo Custo, uma iniciativa voltada para a democratização do ensino de IoT e monitoramento ambiental no Programa Educação.
 
-<img width="452" height="643" alt="image" src="https://github.com/user-attachments/assets/e83ad1d2-5ae8-495f-a1bc-b503a53ec188" />
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/e83ad1d2-5ae8-495f-a1bc-b503a53ec188" width="452" height="643" alt="image" >
+</div>
 
 📋 Sobre o Projeto O objetivo principal é fornecer uma base sólida para que estudantes de ensino fundamental e médio possam construir, programar e operar suas próprias estações meteorológicas. O projeto utiliza hardware acessível e software de código aberto para monitorar variáveis como:
 Temperatura do Ar, Umidade Relativa do Ar, Pressão Atmosférica, Precipitação (Pluviometria), Ponto de Orvalho.
